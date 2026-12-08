@@ -9,6 +9,7 @@ spec:
         elements:
           - env: dev
           - env: prod
+          - env: test     # new
   template:
     metadata:
       name: 'appset-list-{{env}}'
